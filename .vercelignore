@@ -1,0 +1,9 @@
+node_modules
+.next
+dist
+logs
+tmp
+*.gz
+*.zip
+*.tar
+datasets/
